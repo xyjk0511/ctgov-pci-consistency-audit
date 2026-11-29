@@ -1,0 +1,102 @@
+{
+ "frozen_at": "2026-11-29T04:33:27-08:00",
+ "frozen_at_meaning": "PREREG.md（v2 封存版）写盘后生成 prereg_seal.json 的实际本地时间",
+ "timezone": "America/Los_Angeles (UTC-08:00)",
+ "prereg_file": "PREREG.md",
+ "prereg_version": "v2（封存版）",
+ "prereg_sha256": "9fafa287560485707e8bb6cc4ae5808a7600ae4c9e1fad8f78885466ede0fd7a",
+ "prereg_draft_v2_sha256": "4b5682e265dddfe300bc4c9ec2c185f5243c6aa275dbcc034d9e4e58b42e1b8f",
+ "prereg_merge_map_sha256": "39974762c2b988ff6285cd668a03ccf2306de603eb826ef780800b050df18a63",
+ "deviations_log": "DEVIATIONS.md",
+ "deviations_sha256": "ba2d90b9c0c2bf94172a32c43c74b3d4a97c303fe7e2d21356d2a4e3629e2f16",
+ "code_root": "preseal/",
+ "code_sha256": {
+  "preseal/acquire_bulk_r2.py": "5bb3a2b1c966a7d60d874b8bb8167f02b8156c0e86c44e0e2a4339ad3b96f864",
+  "preseal/acquire_pages.py": "039e5d57e94b71476946287652671e42f65a550f885e96b6704d878e7aa2bddd",
+  "preseal/acquire_pages_v3.py": "b1951ed535a28db50d8ef70c80af5cad7034ced6c3dd83555a13dd142970093e",
+  "preseal/build_manifest.py": "92a6838a489b3f8eb04891f583565de087df030ff1d1b7da87357ee8e54a2f33",
+  "preseal/build_manifest_bulk.py": "68ccdf5373172a54d0689d53baad6a2e187bbb77241fa7cb3cf6d01e19a383d0",
+  "preseal/build_report.py": "7d30f17c627904a5987d83e645b47275acd67c0bc553129b100a4fa732512de8",
+  "preseal/fetch_schema.py": "1e31f6ed8236d3c306b99bc7408fbd28677001bb8833d3afb299780986f888e8",
+  "preseal/lexical_fixtures.py": "aa5d2bfd852fd41cc99d6eef8313ca2c824c4b04b1fb82667f5f85f023cb7106",
+  "preseal/preseal_counts.py": "38c89c4e6be8f5e51300383c2d6564f386457c02be91bacd14b81265d3a8f596"
+ },
+ "tests_sha256": {
+  "preseal/tests/test_gate.py": "bb9a5e5b1042417aceb46381b835a1b2dc397a0e771a17b1be1a6f692bde1adb"
+ },
+ "data_artifacts_sha256": {
+  "<DATA_ROOT>/bulk_r2/SOURCE_MANIFEST.json": "05bbccc6a5062dc356031846a5c6de8ceea32f1d687bb1de0939183f97f97acc",
+  "<DATA_ROOT>/bulk_r2/PRESEAL_COUNTS.json": "8d0f3d289c28d60cfcfbed753e54b9e6b84d1f99095e19b2d4a576dae175aad5",
+  "<WORK>/preseal/STRUCTURE_REPORT.json": "159b87c6c4bfac0f7618b01024353232a8a69ece14598ac4a993325e51a6e94f",
+  "<WORK>/preseal/STRUCTURE_REPORT_R1.json": "7cbbfa66f514c61bddaf132c677bfb77bfb1370c5974fc40bd2e0bd2a0193249",
+  "<WORK>/preseal/STRUCTURE_REPORT_R2.json": "d4c4e07e5f09fd48c4ac5a2fca0d43d6dad0eb8934988a077610c84aefa84304"
+ },
+ "data_root": "<DATA_ROOT>",
+ "software_versions": {
+  "measured_py_3_12_I": {
+   "python": "3.12.10",
+   "pytest": "9.1.1"
+  }
+ },
+ "synthetic_validation": {
+  "pytest_default": {
+   "log": "preseal/TEST_OUTPUT_seal_default.txt",
+   "sha256": "85bb56ed8867313dc54defc0071d682cbcd2d178068ec8ccaac39c133c077c96",
+   "result": "23 passed, 0 failed"
+  },
+  "pytest_utf8": {
+   "log": "preseal/TEST_OUTPUT_seal_utf8.txt",
+   "sha256": "3d4ea59ecc6036fa8d4ae9868422aa7e40dddea234a23420a9489cbfc5d85177",
+   "result": "23 passed, 0 failed"
+  }
+ },
+ "round_reports_sha256": {
+  "preseal/WORKER_REPORT.md": "858c2f4943efecd2a09e964e7531851c9d27aab54cfa5a27a68981a6d12045fc",
+  "preseal/WORKER_REPORT_R1.md": "ad9caad4270d9bc23fae680cce1d963eca1cbba76156f7fecd7637f5337324e9",
+  "preseal/WORKER_REPORT_R2.md": "5bffcbcb7bad138b58477257a95554dc5dec5fde327549b0a4a9a91d484f95fe",
+  "preseal/INDEPENDENT_REVIEW_R1.md": "492635f63327d4edc1c0ab2990dc9e74682d2715334dd52da52fcc3bd41e25ed",
+  "preseal/INDEPENDENT_REVIEW_R1_SUMMARY.md": "8c24a3f64fbf0732e8640f42e7fec31f4f6eece8869d491fda25fbc09dc89d3c",
+  "preseal/INDEPENDENT_REVIEW_R2.md": "edfc5ade6e8c5ea2bd243b9f17838703c1b8ede24c1b3245cab24c08c8b096ff",
+  "preseal/STRUCTURE_REPORT.md": "a30c81971ef1714461e7cef6973c72d44c47750e29f2fcc81579f0d3cdb435bf",
+  "preseal/STRUCTURE_REPORT_R1.md": "9fbd489cbc671ff39f414ff2b4b07847d1c76c56cbef3cab72dab8eec02e76a3",
+  "preseal/STRUCTURE_REPORT_R2.md": "dc8437a1de81246a30169d5362e8c1adb735b42ae66b625130178a85c12aadf2",
+  "preseal/STRUCTURE_REPORT.json": "159b87c6c4bfac0f7618b01024353232a8a69ece14598ac4a993325e51a6e94f",
+  "preseal/KNOWN_LIMITATIONS_PRESEAL.md": "f4a334be60a6c6f19c2fceb80262f6487ade0fca146d2b999839bcf0084a92ab",
+  "OPEN_ISSUES.json": "62ce417ebb0cefc4d933407d40de3fb53e239a83216389fc4fa6f7cd16f4c237",
+  "preseal/STRUCTURE_REPORT_R1.json": "7cbbfa66f514c61bddaf132c677bfb77bfb1370c5974fc40bd2e0bd2a0193249",
+  "preseal/STRUCTURE_REPORT_R2.json": "d4c4e07e5f09fd48c4ac5a2fca0d43d6dad0eb8934988a077610c84aefa84304"
+ },
+ "gate_summary": {
+  "all_gates_pass": true,
+  "hash_checks": {
+   "manifest_field_hash_matches": true,
+   "manifest_file_hash_matches": true,
+   "protocol_draft_hash_matches": true
+  },
+  "L": 7087,
+  "M": 7096,
+  "nct_in_L": 3155,
+  "M_minus_L_over_M": 0.0012683201803833145,
+  "stage_counts_decay": [
+   86905,
+   29594,
+   10544,
+   8450,
+   7814,
+   7233
+  ],
+  "unique_valid_nct": 613799,
+  "expected_totalCount": 613799
+ },
+ "first_outcome_access": null,
+ "first_outcome_access_note": "尚未接触结局数值；首次接触时另行记录",
+ "known_limitations": [
+  "N3",
+  "N4",
+  "N5"
+ ],
+ "known_limitations_file": "preseal/KNOWN_LIMITATIONS_PRESEAL.md",
+ "sealed_copy": "sealed/PREREG_v2_9fafa2875604.md",
+ "sealed_copy_sha256": "9fafa287560485707e8bb6cc4ae5808a7600ae4c9e1fad8f78885466ede0fd7a",
+ "note": "DEVIATIONS.md 追加 D2/D3/D4；PREREG.md = v2 原文 + 封存说明行 + Status 行替换（PREREG_MERGE_MAP.md 证明其余行逐字相同）。"
+}

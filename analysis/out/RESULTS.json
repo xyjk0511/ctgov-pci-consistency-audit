@@ -1,0 +1,1046 @@
+{
+  "generated_utc": "2026-11-29T13:21:41Z",
+  "manifest_meta": {
+    "manifest_path": "<DATA_ROOT>/bulk_r2/SOURCE_MANIFEST.json",
+    "manifest_sha256_field": "eb1014247545f6f64ffe2dcf6718397ef3080034e0a5ca4694b2e80e6dbdba9d",
+    "manifest_file_sha256": "05bbccc6a5062dc356031846a5c6de8ceea32f1d687bb1de0939183f97f97acc",
+    "zip_path": "<DATA_ROOT>/bulk_r2/ctgov_studies_r2.json.zip",
+    "zip_bytes_expected": 2799873712,
+    "zip_bytes_actual": 2799873712,
+    "zip_sha256_expected": "40fa68e1d90f54a4bf616e631503462bd67777ba269b76efa14bc7b3afc791e6",
+    "zip_sha256_actual": "40fa68e1d90f54a4bf616e631503462bd67777ba269b76efa14bc7b3afc791e6",
+    "zip_ok": true,
+    "n_members": 613799,
+    "unique_valid_nct": 613799,
+    "timing": {
+      "start_utc": "2026-11-29T08:42:44Z",
+      "end_utc": "2026-11-29T09:50:18Z"
+    },
+    "version_check": {
+      "api_version_pre": "2.0.5",
+      "api_version_post": "2.0.5",
+      "data_timestamp_pre": "2026-11-27T10:00:05",
+      "data_timestamp_post": "2026-11-27T10:00:05",
+      "stable": true,
+      "api_version_at_reconcile": "2.0.5",
+      "data_timestamp_at_reconcile": "2026-11-27T10:00:05",
+      "stable_at_reconcile": true
+    },
+    "acceptance_all_pass": true
+  },
+  "acquisition_repro": {
+    "studies_total": 613799,
+    "studies_with_results": 81215,
+    "unique_valid_nct": 613799,
+    "parse_errors": 0,
+    "nct_bad_format": 0,
+    "duplicate_exact_collapsed": 0,
+    "duplicate_conflict": 0,
+    "outcomes_with_duplicate_group_defs": 0,
+    "excluded_structural": {}
+  },
+  "cohort_flow": {
+    "counts": {
+      "analysis_objects_total": 331290,
+      "primary_analyses": 86905,
+      "superiority_primary": 29594,
+      "recognized_param": 10544,
+      "two_sided_95": 8450,
+      "two_valid_groups": 7814,
+      "method_ok": 7233,
+      "M": 7096,
+      "L": 7087,
+      "distinct_nct_in_M": 3157,
+      "distinct_nct_in_L": 3155,
+      "M_minus_L": 9,
+      "M_minus_L_over_M": 0.0012683201803833145
+    },
+    "stage_distinct_nct": {
+      "has_analysis": 27153,
+      "primary": 25466,
+      "superiority": 10069,
+      "param": 4396,
+      "sided95": 3649,
+      "groups": 3444,
+      "method": 3223,
+      "M": 3157,
+      "L": 3155
+    },
+    "first_fail_preseal": {
+      "noninferiority_not_superiority": 57311,
+      "not_primary": 244385,
+      "param_absent": 11249,
+      "param_unmapped": 7801,
+      "ci_level_not_95": 1826,
+      "method_missing": 528,
+      "ci_not_two_sided": 268,
+      "invalid_groups": 636,
+      "numfield_missing_or_unavailable": 137,
+      "method_one_sided": 53,
+      "lexical_unsupported": 9
+    },
+    "all_reasons_preseal": {
+      "noninferiority_not_superiority": 57311,
+      "param_absent": 28740,
+      "ci_not_two_sided": 31253,
+      "ci_level_not_95": 42718,
+      "numfield_missing_or_unavailable": 56356,
+      "not_primary": 244385,
+      "param_unmapped": 31164,
+      "method_missing": 18229,
+      "invalid_groups": 20216,
+      "method_one_sided": 1302,
+      "tested_noninferiority_true": 2717,
+      "lexical_unsupported": 9
+    },
+    "postseal_L_to_N": {
+      "L": 7087,
+      "N": 7068,
+      "distinct_nct_in_N": 3146,
+      "excluded_total": 19,
+      "first_reason": {
+        "p_out_of_domain": 4,
+        "empty_p_set": 1,
+        "ratio_out_of_domain": 14,
+        "infeasible_ci": 0
+      },
+      "all_reasons": {
+        "p_out_of_domain": 4,
+        "empty_p_set": 1,
+        "ratio_out_of_domain": 14,
+        "infeasible_ci": 0
+      }
+    }
+  },
+  "primary": {
+    "N": 7068,
+    "G_ncts": 3146,
+    "G_clusters": 3146,
+    "D": 174,
+    "D_A": 123,
+    "D_B": 51,
+    "C": 6798,
+    "U": 96,
+    "prop_D": 0.02461799660441426,
+    "prop_D_A": 0.01740237691001698,
+    "prop_D_B": 0.007215619694397283,
+    "prop_C": 0.9617996604414262,
+    "prop_U": 0.013582342954159592,
+    "compatible_range": [
+      0.02461799660441426,
+      0.038200339558573854
+    ],
+    "inference": {
+      "estimable": true,
+      "N": 7068,
+      "D": 174,
+      "G": 3146,
+      "clusters_with_event": 101,
+      "clusters_with_nonevent": 3107,
+      "q_hat": 0.02461799660441426,
+      "v_hat": 3.948119513091381e-05,
+      "se": 0.006283406331832584,
+      "t_critical": 1.9607185692601146,
+      "df": 3145,
+      "ci_available": true,
+      "ci_95": [
+        0.014884640063939492,
+        0.04045480632546168
+      ],
+      "ci_width": 0.02557016626152219,
+      "ci_unavailable_reasons": [],
+      "threshold_decision": "supports"
+    },
+    "L": 7087,
+    "excluded_postseal_total": 19,
+    "excluded_postseal_first_reason": {
+      "p_out_of_domain": 4,
+      "empty_p_set": 1,
+      "ratio_out_of_domain": 14,
+      "infeasible_ci": 0
+    },
+    "excluded_postseal_all_reasons": {
+      "p_out_of_domain": 4,
+      "empty_p_set": 1,
+      "ratio_out_of_domain": 14,
+      "infeasible_ci": 0
+    },
+    "bare_zero_p_exact_in_L": 2,
+    "bare_zero_p_exact_in_N": 2,
+    "bare_zero_p_unit_in_N": 2
+  },
+  "secondary": {
+    "q1_directions_and_families": {
+      "direction_A": {
+        "count": 123,
+        "N": 7068,
+        "proportion": 0.01740237691001698,
+        "inference": {
+          "estimable": true,
+          "N": 7068,
+          "D": 123,
+          "G": 3146,
+          "clusters_with_event": 70,
+          "clusters_with_nonevent": 3117,
+          "q_hat": 0.01740237691001698,
+          "v_hat": 3.060631197337739e-05,
+          "se": 0.005532297169655421,
+          "t_critical": 1.9607185692601146,
+          "df": 3145,
+          "ci_available": true,
+          "ci_95": [
+            0.009304086649960469,
+            0.032319478687158516
+          ],
+          "ci_width": 0.023015392037198046,
+          "ci_unavailable_reasons": [],
+          "threshold_decision": "uncertain"
+        }
+      },
+      "direction_B": {
+        "count": 51,
+        "N": 7068,
+        "proportion": 0.007215619694397283,
+        "inference": {
+          "estimable": true,
+          "N": 7068,
+          "D": 51,
+          "G": 3146,
+          "clusters_with_event": 37,
+          "clusters_with_nonevent": 3136,
+          "q_hat": 0.007215619694397283,
+          "v_hat": 1.7946083498625439e-06,
+          "se": 0.001339629930190627,
+          "t_critical": 1.9607185692601146,
+          "df": 3145,
+          "ci_available": true,
+          "ci_95": [
+            0.005011817802528507,
+            0.010378371809931584
+          ],
+          "ci_width": 0.005366554007403077,
+          "ci_unavailable_reasons": [],
+          "threshold_decision": "uncertain"
+        }
+      },
+      "by_parameter_family": {
+        "mean_difference_final": {
+          "N": 1847,
+          "G_ncts": 691,
+          "G_clusters": 691,
+          "D": 35,
+          "D_A": 20,
+          "D_B": 15,
+          "C": 1782,
+          "U": 30,
+          "prop_D": 0.018949648077964266,
+          "prop_D_A": 0.010828370330265295,
+          "prop_D_B": 0.008121277747698972,
+          "prop_C": 0.9648077964266378,
+          "prop_U": 0.016242555495397944,
+          "compatible_range": [
+            0.018949648077964266,
+            0.03519220357336221
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 1847,
+            "D": 35,
+            "G": 691,
+            "clusters_with_event": 26,
+            "clusters_with_nonevent": 677,
+            "q_hat": 0.018949648077964266,
+            "v_hat": 1.4936190241253729e-05,
+            "se": 0.0038647367622198707,
+            "t_critical": 1.9634079949475158,
+            "df": 690,
+            "ci_available": true,
+            "ci_95": [
+              0.012679533024825357,
+              0.028231717702815098
+            ],
+            "ci_width": 0.015552184677989741,
+            "ci_unavailable_reasons": [],
+            "threshold_decision": "supports"
+          },
+          "preseal_flow": {
+            "primary_mapped": 8890,
+            "superiority_and_param": 3131,
+            "two_sided_95": 2283,
+            "two_valid_groups": 2018,
+            "method_ok": 1899,
+            "excluded_missing_or_unavailable": 49,
+            "M": 1850,
+            "excluded_lexical_unsupported": 0,
+            "L": 1850
+          },
+          "postseal_exclusions": {
+            "total": 3,
+            "first_reason": {
+              "p_out_of_domain": 2,
+              "empty_p_set": 1,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 2,
+              "empty_p_set": 1,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "mean_difference_net": {
+          "N": 828,
+          "G_ncts": 347,
+          "G_clusters": 347,
+          "D": 14,
+          "D_A": 12,
+          "D_B": 2,
+          "C": 801,
+          "U": 13,
+          "prop_D": 0.016908212560386472,
+          "prop_D_A": 0.014492753623188406,
+          "prop_D_B": 0.0024154589371980675,
+          "prop_C": 0.967391304347826,
+          "prop_U": 0.01570048309178744,
+          "compatible_range": [
+            0.016908212560386472,
+            0.03260869565217391
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 828,
+            "D": 14,
+            "G": 347,
+            "clusters_with_event": 11,
+            "clusters_with_nonevent": 340,
+            "q_hat": 0.016908212560386472,
+            "v_hat": 3.776033186570665e-05,
+            "se": 0.006144943601507393,
+            "t_critical": null,
+            "df": 346,
+            "ci_available": false,
+            "ci_95": null,
+            "ci_width": null,
+            "ci_unavailable_reasons": [
+              "flagged_clusters_lt_20"
+            ],
+            "threshold_decision": "uncertain"
+          },
+          "preseal_flow": {
+            "primary_mapped": 4088,
+            "superiority_and_param": 1527,
+            "two_sided_95": 1047,
+            "two_valid_groups": 934,
+            "method_ok": 857,
+            "excluded_missing_or_unavailable": 28,
+            "M": 829,
+            "excluded_lexical_unsupported": 0,
+            "L": 829
+          },
+          "postseal_exclusions": {
+            "total": 1,
+            "first_reason": {
+              "p_out_of_domain": 1,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 1,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "ls_mean_difference": {
+          "N": 1210,
+          "G_ncts": 504,
+          "G_clusters": 504,
+          "D": 17,
+          "D_A": 13,
+          "D_B": 4,
+          "C": 1184,
+          "U": 9,
+          "prop_D": 0.014049586776859505,
+          "prop_D_A": 0.010743801652892562,
+          "prop_D_B": 0.003305785123966942,
+          "prop_C": 0.9785123966942149,
+          "prop_U": 0.00743801652892562,
+          "compatible_range": [
+            0.014049586776859505,
+            0.021487603305785124
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 1210,
+            "D": 17,
+            "G": 504,
+            "clusters_with_event": 14,
+            "clusters_with_nonevent": 501,
+            "q_hat": 0.014049586776859505,
+            "v_hat": 1.5365836531182865e-05,
+            "se": 0.003919928128318537,
+            "t_critical": null,
+            "df": 503,
+            "ci_available": false,
+            "ci_95": null,
+            "ci_width": null,
+            "ci_unavailable_reasons": [
+              "flagged_clusters_lt_20"
+            ],
+            "threshold_decision": "uncertain"
+          },
+          "preseal_flow": {
+            "primary_mapped": 4768,
+            "superiority_and_param": 1574,
+            "two_sided_95": 1287,
+            "two_valid_groups": 1265,
+            "method_ok": 1234,
+            "excluded_missing_or_unavailable": 16,
+            "M": 1218,
+            "excluded_lexical_unsupported": 8,
+            "L": 1210
+          },
+          "postseal_exclusions": {
+            "total": 0,
+            "first_reason": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "odds_ratio": {
+          "N": 1540,
+          "G_ncts": 638,
+          "G_clusters": 638,
+          "D": 65,
+          "D_A": 49,
+          "D_B": 16,
+          "C": 1460,
+          "U": 15,
+          "prop_D": 0.04220779220779221,
+          "prop_D_A": 0.031818181818181815,
+          "prop_D_B": 0.01038961038961039,
+          "prop_C": 0.948051948051948,
+          "prop_U": 0.00974025974025974,
+          "compatible_range": [
+            0.04220779220779221,
+            0.05194805194805195
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 1540,
+            "D": 65,
+            "G": 638,
+            "clusters_with_event": 17,
+            "clusters_with_nonevent": 632,
+            "q_hat": 0.04220779220779221,
+            "v_hat": 0.0006287141833917528,
+            "se": 0.025074173633277585,
+            "t_critical": null,
+            "df": 637,
+            "ci_available": false,
+            "ci_95": null,
+            "ci_width": null,
+            "ci_unavailable_reasons": [
+              "flagged_clusters_lt_20"
+            ],
+            "threshold_decision": "uncertain"
+          },
+          "preseal_flow": {
+            "primary_mapped": 3913,
+            "superiority_and_param": 1981,
+            "two_sided_95": 1798,
+            "two_valid_groups": 1651,
+            "method_ok": 1567,
+            "excluded_missing_or_unavailable": 20,
+            "M": 1547,
+            "excluded_lexical_unsupported": 0,
+            "L": 1547
+          },
+          "postseal_exclusions": {
+            "total": 7,
+            "first_reason": {
+              "p_out_of_domain": 1,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 6,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 1,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 6,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "hazard_ratio": {
+          "N": 1186,
+          "G_ncts": 791,
+          "G_clusters": 791,
+          "D": 36,
+          "D_A": 23,
+          "D_B": 13,
+          "C": 1135,
+          "U": 15,
+          "prop_D": 0.03035413153456998,
+          "prop_D_A": 0.0193929173693086,
+          "prop_D_B": 0.010961214165261383,
+          "prop_C": 0.9569983136593592,
+          "prop_U": 0.012647554806070826,
+          "compatible_range": [
+            0.03035413153456998,
+            0.04300168634064081
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 1186,
+            "D": 36,
+            "G": 791,
+            "clusters_with_event": 28,
+            "clusters_with_nonevent": 780,
+            "q_hat": 0.03035413153456998,
+            "v_hat": 3.553504460507358e-05,
+            "se": 0.005961127796405104,
+            "t_critical": 1.962971387213268,
+            "df": 790,
+            "ci_available": true,
+            "ci_95": [
+              0.020601669891971243,
+              0.044513408731541866
+            ],
+            "ci_width": 0.023911738839570623,
+            "ci_unavailable_reasons": [],
+            "threshold_decision": "supports"
+          },
+          "preseal_flow": {
+            "primary_mapped": 3446,
+            "superiority_and_param": 1553,
+            "two_sided_95": 1371,
+            "two_valid_groups": 1334,
+            "method_ok": 1209,
+            "excluded_missing_or_unavailable": 16,
+            "M": 1193,
+            "excluded_lexical_unsupported": 1,
+            "L": 1192
+          },
+          "postseal_exclusions": {
+            "total": 6,
+            "first_reason": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 6,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 6,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "risk_ratio": {
+          "N": 213,
+          "G_ncts": 144,
+          "G_clusters": 144,
+          "D": 4,
+          "D_A": 4,
+          "D_B": 0,
+          "C": 199,
+          "U": 10,
+          "prop_D": 0.018779342723004695,
+          "prop_D_A": 0.018779342723004695,
+          "prop_D_B": 0.0,
+          "prop_C": 0.9342723004694836,
+          "prop_U": 0.046948356807511735,
+          "compatible_range": [
+            0.018779342723004695,
+            0.06572769953051644
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 213,
+            "D": 4,
+            "G": 144,
+            "clusters_with_event": 4,
+            "clusters_with_nonevent": 143,
+            "q_hat": 0.018779342723004695,
+            "v_hat": 8.490390279772886e-05,
+            "se": 0.009214331380937461,
+            "t_critical": null,
+            "df": 143,
+            "ci_available": false,
+            "ci_95": null,
+            "ci_width": null,
+            "ci_unavailable_reasons": [
+              "flagged_clusters_lt_20"
+            ],
+            "threshold_decision": "uncertain"
+          },
+          "preseal_flow": {
+            "primary_mapped": 900,
+            "superiority_and_param": 393,
+            "two_sided_95": 359,
+            "two_valid_groups": 317,
+            "method_ok": 223,
+            "excluded_missing_or_unavailable": 8,
+            "M": 215,
+            "excluded_lexical_unsupported": 0,
+            "L": 215
+          },
+          "postseal_exclusions": {
+            "total": 2,
+            "first_reason": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 2,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 2,
+              "infeasible_ci": 0
+            }
+          }
+        },
+        "risk_difference": {
+          "N": 244,
+          "G_ncts": 154,
+          "G_clusters": 154,
+          "D": 3,
+          "D_A": 2,
+          "D_B": 1,
+          "C": 237,
+          "U": 4,
+          "prop_D": 0.012295081967213115,
+          "prop_D_A": 0.00819672131147541,
+          "prop_D_B": 0.004098360655737705,
+          "prop_C": 0.9713114754098361,
+          "prop_U": 0.01639344262295082,
+          "compatible_range": [
+            0.012295081967213115,
+            0.028688524590163935
+          ],
+          "inference": {
+            "estimable": true,
+            "N": 244,
+            "D": 3,
+            "G": 154,
+            "clusters_with_event": 3,
+            "clusters_with_nonevent": 154,
+            "q_hat": 0.012295081967213115,
+            "v_hat": 4.8439326349646344e-05,
+            "se": 0.006959836661132669,
+            "t_critical": null,
+            "df": 153,
+            "ci_available": false,
+            "ci_95": null,
+            "ci_width": null,
+            "ci_unavailable_reasons": [
+              "flagged_clusters_lt_20"
+            ],
+            "threshold_decision": "uncertain"
+          },
+          "preseal_flow": {
+            "primary_mapped": 996,
+            "superiority_and_param": 385,
+            "two_sided_95": 305,
+            "two_valid_groups": 295,
+            "method_ok": 244,
+            "excluded_missing_or_unavailable": 0,
+            "M": 244,
+            "excluded_lexical_unsupported": 0,
+            "L": 244
+          },
+          "postseal_exclusions": {
+            "total": 0,
+            "first_reason": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            },
+            "all_reasons": {
+              "p_out_of_domain": 0,
+              "empty_p_set": 0,
+              "ratio_out_of_domain": 0,
+              "infeasible_ci": 0
+            }
+          }
+        }
+      }
+    },
+    "q2_point_outside_ci": {
+      "count_outside": 0,
+      "N": 7068,
+      "G_ncts": 3146,
+      "proportion": 0.0,
+      "inference": {
+        "estimable": true,
+        "N": 7068,
+        "D": 0,
+        "G": 3146,
+        "clusters_with_event": 0,
+        "clusters_with_nonevent": 3146,
+        "q_hat": 0.0,
+        "v_hat": 0.0,
+        "se": 0.0,
+        "t_critical": null,
+        "df": 3145,
+        "ci_available": false,
+        "ci_95": null,
+        "ci_width": null,
+        "ci_unavailable_reasons": [
+          "flagged_clusters_lt_20",
+          "boundary_proportion",
+          "zero_variance"
+        ],
+        "threshold_decision": "uncertain"
+      }
+    },
+    "q3_study_level_any_flag": {
+      "ncts_with_any_flag": 101,
+      "G_ncts": 3146,
+      "proportion": 0.032104259376986646,
+      "inference": {
+        "estimable": true,
+        "N": 3146,
+        "D": 101,
+        "G": 3146,
+        "clusters_with_event": 101,
+        "clusters_with_nonevent": 3045,
+        "q_hat": 0.032104259376986646,
+        "v_hat": 9.88031030424223e-06,
+        "se": 0.0031432960891780827,
+        "t_critical": 1.9607185692601146,
+        "df": 3145,
+        "ci_available": true,
+        "ci_95": [
+          0.026481377301644977,
+          0.03887339293890457
+        ],
+        "ci_width": 0.012392015637259595,
+        "ci_unavailable_reasons": [],
+        "threshold_decision": "supports"
+      },
+      "analyses_per_nct_distribution": {
+        "G_ncts": 3146,
+        "min": 1,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p90": 4.0,
+        "p95": 6.0,
+        "p99": 15.0,
+        "max": 196,
+        "mean": 2.2466624284806103,
+        "sd": 4.820484573980153,
+        "histogram": {
+          "1": 1807,
+          "2": 717,
+          "3": 244,
+          "4": 170,
+          "5": 36,
+          "6": 42,
+          "7": 23,
+          "8": 18,
+          "9": 18,
+          "10": 12,
+          "11": 4,
+          "12": 12,
+          "13": 5,
+          "14": 3,
+          "15": 6,
+          "16": 5,
+          "18": 2,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "22": 2,
+          "24": 2,
+          "25": 1,
+          "26": 2,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "35": 1,
+          "37": 1,
+          "42": 1,
+          "43": 1,
+          "47": 2,
+          "48": 1,
+          "72": 1,
+          "196": 1
+        }
+      }
+    }
+  },
+  "sensitivities": {
+    "S1_display_truncation": {
+      "N": 7068,
+      "G_ncts": 3146,
+      "G_clusters": 3146,
+      "D": 170,
+      "D_A": 121,
+      "D_B": 49,
+      "C": 6694,
+      "U": 204,
+      "prop_D": 0.024052065647990947,
+      "prop_D_A": 0.017119411431805318,
+      "prop_D_B": 0.006932654216185626,
+      "prop_C": 0.9470854555744199,
+      "prop_U": 0.028862478777589132,
+      "compatible_range": [
+        0.024052065647990947,
+        0.05291454442558008
+      ],
+      "inference": {
+        "estimable": true,
+        "N": 7068,
+        "D": 170,
+        "G": 3146,
+        "clusters_with_event": 99,
+        "clusters_with_nonevent": 3108,
+        "q_hat": 0.024052065647990947,
+        "v_hat": 3.951492283547572e-05,
+        "se": 0.006286089629926997,
+        "t_critical": 1.9607185692601146,
+        "df": 3145,
+        "ci_available": true,
+        "ci_95": [
+          0.01436830703274936,
+          0.039997503506099354
+        ],
+        "ci_width": 0.02562919647334999,
+        "ci_unavailable_reasons": [],
+        "threshold_decision": "supports"
+      }
+    },
+    "S2_lead_sponsor_clustering": {
+      "N": 7068,
+      "G_ncts": 3146,
+      "G_clusters": 852,
+      "D": 174,
+      "D_A": 123,
+      "D_B": 51,
+      "C": 6798,
+      "U": 96,
+      "prop_D": 0.02461799660441426,
+      "prop_D_A": 0.01740237691001698,
+      "prop_D_B": 0.007215619694397283,
+      "prop_C": 0.9617996604414262,
+      "prop_U": 0.013582342954159592,
+      "compatible_range": [
+        0.02461799660441426,
+        0.038200339558573854
+      ],
+      "inference": {
+        "estimable": true,
+        "N": 7068,
+        "D": 174,
+        "G": 852,
+        "clusters_with_event": 72,
+        "clusters_with_nonevent": 838,
+        "q_hat": 0.02461799660441426,
+        "v_hat": 4.4432904758598185e-05,
+        "se": 0.006665801134042193,
+        "t_critical": 1.9627555138546287,
+        "df": 851,
+        "ci_available": true,
+        "ci_95": [
+          0.014425614247828952,
+          0.04170703640533233
+        ],
+        "ci_width": 0.02728142215750338,
+        "ci_unavailable_reasons": [],
+        "threshold_decision": "supports"
+      },
+      "sponsor_structure_in_N": {
+        "K_total_sponsor_clusters": 852,
+        "distinct_normalized_names_in_N": 852,
+        "ncts_with_missing_sponsor_in_N": 0,
+        "ncts_with_present_sponsor_in_N": 3146,
+        "rows_with_present_sponsor_in_N": 7068,
+        "rows_with_missing_sponsor_in_N": 0,
+        "top_cluster_max_rows": 339,
+        "top_cluster_max_ncts": 103
+      },
+      "comparison_with_primary_nct_clustering": {
+        "primary_nct_ci_width": 0.02557016626152219,
+        "sponsor_ci_width": 0.02728142215750338,
+        "width_ratio_sponsor_over_nct": 1.0669239252681855,
+        "primary_threshold_decision": "supports",
+        "sponsor_threshold_decision": "supports",
+        "threshold_decisions_agree": true,
+        "robust_to_sponsor_clustering": true
+      }
+    },
+    "S3_ttest_2sided": {
+      "N": 394,
+      "G_ncts": 183,
+      "G_clusters": 183,
+      "D": 13,
+      "D_A": 9,
+      "D_B": 4,
+      "C": 374,
+      "U": 7,
+      "prop_D": 0.03299492385786802,
+      "prop_D_A": 0.02284263959390863,
+      "prop_D_B": 0.01015228426395939,
+      "prop_C": 0.949238578680203,
+      "prop_U": 0.017766497461928935,
+      "compatible_range": [
+        0.03299492385786802,
+        0.050761421319796954
+      ],
+      "inference": {
+        "estimable": true,
+        "N": 394,
+        "D": 13,
+        "G": 183,
+        "clusters_with_event": 9,
+        "clusters_with_nonevent": 175,
+        "q_hat": 0.03299492385786802,
+        "v_hat": 0.00017579782070342218,
+        "se": 0.013258877052881295,
+        "t_critical": null,
+        "df": 182,
+        "ci_available": false,
+        "ci_95": null,
+        "ci_width": null,
+        "ci_unavailable_reasons": [
+          "flagged_clusters_lt_20"
+        ],
+        "threshold_decision": "uncertain"
+      },
+      "M": 394,
+      "L": 394,
+      "excluded_postseal_total": 0,
+      "excluded_postseal_first_reason": {
+        "p_out_of_domain": 0,
+        "empty_p_set": 0,
+        "ratio_out_of_domain": 0,
+        "infeasible_ci": 0
+      }
+    },
+    "S4_superiority_or_other": {
+      "N": 12774,
+      "G_ncts": 5165,
+      "G_clusters": 5165,
+      "D": 275,
+      "D_A": 191,
+      "D_B": 84,
+      "C": 12320,
+      "U": 179,
+      "prop_D": 0.02152810396117113,
+      "prop_D_A": 0.014952246751213403,
+      "prop_D_B": 0.006575857209957727,
+      "prop_C": 0.9644590574604666,
+      "prop_U": 0.014012838578362299,
+      "compatible_range": [
+        0.02152810396117113,
+        0.035540942539533424
+      ],
+      "inference": {
+        "estimable": true,
+        "N": 12774,
+        "D": 275,
+        "G": 5165,
+        "clusters_with_event": 156,
+        "clusters_with_nonevent": 5098,
+        "q_hat": 0.02152810396117113,
+        "v_hat": 1.6004903314264106e-05,
+        "se": 0.004000612867332217,
+        "t_critical": 1.9604234767744284,
+        "df": 5164,
+        "ci_available": true,
+        "ci_95": [
+          0.014935622052192715,
+          0.030939068612847332
+        ],
+        "ci_width": 0.016003446560654618,
+        "ci_unavailable_reasons": [],
+        "threshold_decision": "supports"
+      },
+      "population_label": "superiority-or-other",
+      "M": 12806,
+      "L": 12797,
+      "excluded_postseal_total": 23,
+      "excluded_postseal_first_reason": {
+        "p_out_of_domain": 6,
+        "empty_p_set": 1,
+        "ratio_out_of_domain": 16,
+        "infeasible_ci": 0
+      },
+      "excluded_postseal_all_reasons": {
+        "p_out_of_domain": 6,
+        "empty_p_set": 1,
+        "ratio_out_of_domain": 16,
+        "infeasible_ci": 0
+      }
+    },
+    "S5_equal_nct_weighting": {
+      "estimable": true,
+      "N": 7068,
+      "G": 3146,
+      "D": 174,
+      "U": 96,
+      "C": 6798,
+      "clusters_with_event": 101,
+      "clusters_with_nonevent": 3107,
+      "q_T": 0.019120950972054414,
+      "compatible_range": [
+        0.019120950972054414,
+        0.0345835118397783
+      ],
+      "v_hat": 4.731102629035091e-06,
+      "se": 0.0021751097970068296,
+      "t_critical": 1.9607185692601146,
+      "df": 3145,
+      "ci_available": true,
+      "ci_95": [
+        0.01529140893641753,
+        0.02388628974588423
+      ],
+      "ci_width": 0.008594880809466701,
+      "ci_unavailable_reasons": [],
+      "threshold_decision": "supports"
+    }
+  },
+  "audit_sample_counts": {
+    "A": 50,
+    "B": 50,
+    "C": 50,
+    "U": 50
+  },
+  "audit_table_receipt": {
+    "file_path": "results/AUDIT_TABLE.csv",
+    "row_count_excluding_header": 7087,
+    "bytes": 629317,
+    "sha256": "6a8ebf97806dae10925ac06aa6832c9abf574cb937c743a51b262d3944570615"
+  },
+  "audit_sample_receipt": {
+    "file_path": "analysis/out/AUDIT_SAMPLE.csv",
+    "row_count_excluding_header": 200,
+    "strata_counts": {
+      "A": 50,
+      "B": 50,
+      "C": 50,
+      "U": 50
+    },
+    "sha256": "b399f2de52467e5c794b40c459d4ff5b887f720380eecdcc285ac04f72b2b716"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "generated_utc": "2026-11-29T12:28:35Z",
+  "task_id": "36-ctgov-stat-consistency-preseal-gate",
+  "round": 2,
+  "hashes": {
+    "source_manifest_sha256_field": "eb1014247545f6f64ffe2dcf6718397ef3080034e0a5ca4694b2e80e6dbdba9d",
+    "source_manifest_file_sha256": "05bbccc6a5062dc356031846a5c6de8ceea32f1d687bb1de0939183f97f97acc",
+    "preseal_counts_file_sha256": "8d0f3d289c28d60cfcfbed753e54b9e6b84d1f99095e19b2d4a576dae175aad5",
+    "preseal_counts_script_sha256": "38c89c4e6be8f5e51300383c2d6564f386457c02be91bacd14b81265d3a8f596",
+    "lexical_grammar_sha256": "42d0602b9505426a9e17d03f1111fcd37a465967b23863823ca0487e23c3e0d0",
+    "protocol_draft_sha256": "4b5682e265dddfe300bc4c9ec2c185f5243c6aa275dbcc034d9e4e58b42e1b8f"
+  },
+  "hash_checks": {
+    "manifest_field_hash_matches": true,
+    "manifest_file_hash_matches": true,
+    "protocol_draft_hash_matches": true
+  },
+  "gates": {
+    "complete_source_acceptance": {
+      "verdict": "PASS",
+      "pass": true,
+      "evidence": {
+        "crc_all_ok": true,
+        "first_bad_member": null,
+        "n_members": 613799,
+        "no_parse_errors": true,
+        "no_conflict": true,
+        "bad_nct_zero": true,
+        "version_stable": true,
+        "version_stable_at_reconcile": true,
+        "unique_nct_reconciles_totalCount": true,
+        "all_pass": true
+      },
+      "unique_nct": 613799,
+      "expected_totalCount": 613799,
+      "version_stable": true,
+      "version_stable_at_reconcile": true
+    },
+    "L_ge_5000": {
+      "value": 7087,
+      "pass": true
+    },
+    "nct_in_L_ge_1000": {
+      "value": 3155,
+      "pass": true
+    },
+    "M_minus_L_over_M_le_020": {
+      "value": 0.0012683201803833145,
+      "pass": true
+    },
+    "M_nonzero": {
+      "value": 7096,
+      "pass": true
+    },
+    "no_duplicate_conflict": {
+      "value": 0,
+      "pass": true
+    },
+    "no_parse_errors": {
+      "value": 0,
+      "pass": true
+    },
+    "no_bad_nct": {
+      "value": 0,
+      "pass": true
+    },
+    "no_dup_group_defs": {
+      "value": 0,
+      "pass": true
+    },
+    "no_tni_schema_conflict": {
+      "value": 0,
+      "pass": true
+    },
+    "no_numfield_nonstring": {
+      "value": 0,
+      "pass": true
+    }
+  },
+  "counts": {
+    "analysis_objects_total": 331290,
+    "primary_analyses": 86905,
+    "superiority_primary": 29594,
+    "recognized_param": 10544,
+    "two_sided_95": 8450,
+    "two_valid_groups": 7814,
+    "method_ok": 7233,
+    "M": 7096,
+    "L": 7087,
+    "distinct_nct_in_M": 3157,
+    "distinct_nct_in_L": 3155,
+    "M_minus_L": 9,
+    "M_minus_L_over_M": 0.0012683201803833145
+  },
+  "cohort_flow_first_fail": {
+    "noninferiority_not_superiority": 57311,
+    "not_primary": 244385,
+    "param_absent": 11249,
+    "param_unmapped": 7801,
+    "ci_level_not_95": 1826,
+    "method_missing": 528,
+    "ci_not_two_sided": 268,
+    "invalid_groups": 636,
+    "numfield_missing_or_unavailable": 137,
+    "method_one_sided": 53,
+    "lexical_unsupported": 9
+  },
+  "cohort_flow_all_reasons": {
+    "noninferiority_not_superiority": 57311,
+    "param_absent": 28740,
+    "ci_not_two_sided": 31253,
+    "ci_level_not_95": 42718,
+    "numfield_missing_or_unavailable": 56356,
+    "not_primary": 244385,
+    "param_unmapped": 31164,
+    "method_missing": 18229,
+    "invalid_groups": 20216,
+    "method_one_sided": 1302,
+    "tested_noninferiority_true": 2717,
+    "lexical_unsupported": 9
+  },
+  "stage_distinct_nct": {
+    "has_analysis": 27153,
+    "primary": 25466,
+    "superiority": 10069,
+    "param": 4396,
+    "sided95": 3649,
+    "groups": 3444,
+    "method": 3223,
+    "M": 3157,
+    "L": 3155
+  },
+  "fixed_labels": {
+    "param_family_counts": {
+      "ls_mean_difference": 4768,
+      "odds_ratio": 3913,
+      "hazard_ratio": 3446,
+      "mean_difference_net": 4088,
+      "mean_difference_final": 8890,
+      "risk_difference": 996,
+      "risk_ratio": 900
+    },
+    "param_alias_counts": {
+      "difference in least squares means": 177,
+      "odds ratio (or)": 3913,
+      "hazard ratio (hr)": 3446,
+      "mean difference (net)": 4088,
+      "mean difference (final values)": 8890,
+      "risk difference (rd)": 996,
+      "least squares mean difference": 1339,
+      "least square mean difference": 640,
+      "least squares (ls) mean difference": 207,
+      "ls mean difference": 2037,
+      "risk ratio (rr)": 900,
+      "lsm difference": 170,
+      "difference in ls means": 198
+    },
+    "param_unmapped_absent_key": 28740,
+    "param_unmapped_present_text": 31164,
+    "hypothesis_enum_counts": {
+      "NON_INFERIORITY": 3528,
+      "SUPERIORITY": 29594,
+      "OTHER": 18249,
+      "SUPERIORITY_OR_OTHER": 23232,
+      "NON_INFERIORITY_OR_EQUIVALENCE": 4050,
+      "SUPERIORITY_OR_OTHER_LEGACY": 4100,
+      "NON_INFERIORITY_OR_EQUIVALENCE_LEGACY": 936,
+      "EQUIVALENCE": 3216
+    },
+    "ci_side_counts": {
+      "__MISSING__": 30400,
+      "TWO_SIDED": 55652,
+      "ONE_SIDED": 853
+    },
+    "ci_level_counts": {
+      "absent": 30998,
+      "other": 11720,
+      "pct95": 44187
+    },
+    "method_filter_membership": {
+      "no_match": 67374,
+      "missing": 18229,
+      "one_sided_match": 1302
+    },
+    "testedNonInferiority_presence": {
+      "testedNonInferiority_absent": 69173,
+      "testedNonInferiority_bool": 17732
+    }
+  },
+  "group_structure": {
+    "groupIds_length_counts": {
+      "2": 66689,
+      "1": 15432,
+      "3": 2339,
+      "4": 1709,
+      "5": 255,
+      "10": 3,
+      "6": 225,
+      "8": 121,
+      "12": 16,
+      "7": 37,
+      "9": 42,
+      "15": 10,
+      "14": 2,
+      "16": 11,
+      "72": 3,
+      "13": 7,
+      "11": 1,
+      "39": 3
+    },
+    "valid_two_group_analyses": 66689,
+    "invalid_group_analyses": 20216,
+    "outcomes_with_duplicate_group_defs": 0
+  },
+  "field_availability": {
+    "paramValue": {
+      "absent": 28765,
+      "present": 58140
+    },
+    "ciLowerLimit": {
+      "absent": 35507,
+      "present": 51398
+    },
+    "ciUpperLimit": {
+      "absent": 35554,
+      "present": 51351
+    },
+    "pValue": {
+      "present": 64459,
+      "absent": 22446
+    }
+  },
+  "field_lexical": {
+    "paramValue": {
+      "supported": 7096
+    },
+    "ciLowerLimit": {
+      "supported": 7093,
+      "unsupported": 3
+    },
+    "ciUpperLimit": {
+      "supported": 7091,
+      "unsupported": 5
+    },
+    "pValue": {
+      "supported": 7094,
+      "unsupported": 2
+    }
+  },
+  "format_only": {
+    "decimal": 21112,
+    "pv_leading_dot": 524,
+    "pv_decimal": 7080,
+    "leading_dot": 355,
+    "integer": 149,
+    "pv_integer": 7
+  },
+  "pv_comparator_forms": {
+    "<": 1419,
+    "bare": 5380,
+    "=": 266,
+    ">": 22
+  },
+  "sensitivities_metadata": {
+    "sens3_ttest_2sided_M_rows": 394,
+    "sens3_ttest_2sided_M_ncts": 183,
+    "sens3_ttest_2sided_L_rows": 394,
+    "sens3_ttest_2sided_L_ncts": 183,
+    "sens4_superiority_or_other_M_rows": 12806,
+    "sens4_superiority_or_other_M_ncts": 5178,
+    "sens4_superiority_or_other_L_rows": 12797,
+    "sens4_superiority_or_other_L_ncts": 5176
+  },
+  "sponsor_structure": {
+    "distinct_normalized_names": 855,
+    "ncts_with_missing_sponsor_in_L": 0,
+    "ncts_with_present_sponsor_in_L": 3155,
+    "rows_with_present_sponsor_in_L": 7087,
+    "top_cluster_max_rows": 339,
+    "top_cluster_max_ncts": 103,
+    "name_row_distribution": {
+      "min": 1,
+      "median_rows": 2,
+      "max": 339
+    }
+  },
+  "r1_vs_r2": {
+    "M": {
+      "r1": 7096,
+      "r2": 7096
+    },
+    "L": {
+      "r1": 7087,
+      "r2": 7087
+    },
+    "distinct_nct_in_M": {
+      "r1": 3157,
+      "r2": 3157
+    },
+    "distinct_nct_in_L": {
+      "r1": 3155,
+      "r2": 3155
+    },
+    "analysis_objects_total": {
+      "r1": 331290,
+      "r2": 331290
+    },
+    "primary_analyses": {
+      "r1": 86905,
+      "r2": 86905
+    },
+    "note": "R1 used a 5-field subset over a date-partitioned query (invalid under §3); R2 uses the complete bulk ZIP. Differences reflect full-record content, not method drift."
+  },
+  "all_gates_pass": true
+}
